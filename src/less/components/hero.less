@@ -1,0 +1,28 @@
+.hero-panel {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: @units[7];
+    max-width: 1000px; margin: @units[7] auto; padding: @units[7];
+    picture {
+        display: block; background: #e8f6ff; border: 14px solid #eee; border-radius: 12px 12px 12px 48px;
+        img { display: block; width: 320px; max-width: 100%; }
+    }
+    .hero-card {
+        text-align: center;
+        h2 { font-size: 2.5rem; margin-top: 0; }
+        a { display: inline-block; background: @secondary-bg-color; color: #1b1b1b; padding: @units[3] @units[6]; border-radius: 30px; font-weight: bold; }
+    }
+    // luces de la Pokédex
+    &::before {
+        content: ""; flex-basis: 100%; height: 48px;
+        background:
+            radial-gradient(circle at 24px 24px, #5bd1ff 18px, #fff 19px 23px, transparent 24px),
+            radial-gradient(circle at 70px 12px, #ff6b6b 8px, transparent 9px),
+            radial-gradient(circle at 96px 12px, #ffcb05 8px, transparent 9px),
+            radial-gradient(circle at 122px 12px, #4cd964 8px, transparent 9px);
+    }
+}
+
+h2 { text-align: center; }
+.screen {
+    background: #1b1b1b; border-radius: 20px;
+    .sprite { justify-content: center; padding: @units[2]; img { width: 100%; max-width: 140px; background: #d9f2d0; border-radius: 10px; image-rendering: pixelated; } }
+}

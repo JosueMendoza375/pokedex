@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mi Pokédex</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/less/style.less" />
+</head>
+
+<body>
+    {{>Heading
+    imgurl="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png"
+    titulo="Mi Pokédex"
+    }}
+    <main>
+        {{>HeroPanel
+        hero_img_dsk="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+        hero_img_mob="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+        hero_title="Pikachu, n.º 025"
+        action_uri="#sprites"
+        action_text="Ver sprites"
+        }}
+        <section id="sprites" class="container desktop screen">
+            <h2>Sprites de Pikachu</h2>
+            <div class="grid">
+                <div class="row">
+                    {{#each pokeSprites}}
+                    <div class="col-6 col-m-4 col-l-2 sprite">
+                        <img src="{{this}}" alt="Sprite de Pikachu">
+                    </div>
+                    {{/each}}
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>Datos e imágenes: PokéAPI</footer>
+</body>
+
+</html>

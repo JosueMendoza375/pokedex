@@ -1,0 +1,12 @@
+body { font-family: "Trebuchet MS", Verdana, sans-serif; color: @primary-tx-color; }
+a { color: inherit; }
+header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    padding: @units[3] @units[7]; background: #8e0b20; border-bottom: 8px solid #1b1b1b;
+    .brand-section { display: flex; align-items: center; gap: @units[3]; img { width: 56px; image-rendering: pixelated; } }
+    ul { display: flex; gap: @units[5]; list-style: none; padding: 0; }
+}
+footer {
+    background: #1b1b1b; padding: @units[7]; text-align: center;
+    ul { display: flex; flex-wrap: wrap; justify-content: center; gap: @units[5]; list-style: none; padding: 0; }
+}
